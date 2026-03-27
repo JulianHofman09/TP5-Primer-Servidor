@@ -1,0 +1,23 @@
+{
+  "name": "tp5-primer-servidor",
+  "version": "1.0.0",
+  "description": "tp-express",
+  "homepage": "https://github.com/JulianHofman09/TP5-Primer-Servidor#readme",
+  "bugs": {
+    "url": "https://github.com/JulianHofman09/TP5-Primer-Servidor/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JulianHofman09/TP5-Primer-Servidor.git"
+  },
+  "license": "ISC",
+  "author": "Julian Hofman y Damian Leibman",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
