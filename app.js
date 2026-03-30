@@ -1,12 +1,11 @@
 
-
 import express from "express";
 import { obtenerHora, obtenerFechaCompleta } from "./time.js";
 
 const app = express();
 
 app.get("/", (req, res) => {
-    res.send("Bienvenido al servicio de hora");
+    res.send("Bienvenido al servicio de la hora");
 });
 
 app.get("/hora", (req, res) => {

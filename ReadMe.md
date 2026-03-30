@@ -5,6 +5,7 @@ npm install
 
 ## Ejecutar
 node index.js
+ctrl + click en http://localhost:5000
 
 ## Rutas
 
