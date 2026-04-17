@@ -1,6 +1,6 @@
 
 import express from "express";
-import { obtenerHora, obtenerFechaCompleta } from "./src/time.js";
+import { obtenerHora, obtenerFechaCompleta } from "./time.js";
 
 const app = express();
 
